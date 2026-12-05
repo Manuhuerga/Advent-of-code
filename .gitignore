@@ -1,0 +1,10 @@
+# Personal AoC inputs (must not be published)
+input.txt
+
+# Compiled binaries
+solution
+*.o
+*.out
+*.dSYM/
+
+__pycache__/
