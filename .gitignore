@@ -1,6 +1,3 @@
-# Personal AoC inputs (must not be published)
-input.txt
-
 # Compiled binaries
 solution
 *.o
